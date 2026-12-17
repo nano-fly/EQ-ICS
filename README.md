@@ -4,9 +4,9 @@
 
 </div>
 
-**Training-free:** only a single pretrained DINOv3 model is needed to perform segmentation. <br>
-**Generalizes broadly:**  experiments are conducted on nine datasets, covering semantic, part, and personalized segmentation across natural, medical, underwater, and aerial domains.   <br>
-**Efficient and High-Quality:**  our EQ-ICS achieves an average mIoU score of 60.0%, outperforming the existing training-free approach INSID3 by 4.9% while operating at 2.94× inference speedup. 
+⭕️**Training-free:** only a single pretrained DINOv3 model is needed to perform segmentation. <br>
+⭕️**Generalizes broadly:**  experiments are conducted on nine datasets, covering semantic, part, and personalized segmentation across natural, medical, underwater, and aerial domains.   <br>
+⭕️**Efficient and High-Quality:**  our EQ-ICS achieves an average mIoU score of 60.0%, outperforming the existing training-free approach INSID3 by 4.9% while operating at 2.94× inference speedup. 
 
 <p align="center">
   <img src="assets/lvis_paco_part_efficiency.png" width="70%">
@@ -89,6 +89,7 @@ If you find this work useful in your research, please cite:
 @misc{Ma2026eqics,
   title     = {EQ-ICS: Efficient and  High-Quality Training-Free In-Context Segmentation},
   author    = {Chaofan Ma and Jiale Cao and Jin Xie and Aiping Yang and Yanwei Pang},
+  journal   = {arXiv preprint},
   year      = {2026}
 }
 ```
